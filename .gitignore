@@ -1,0 +1,8 @@
+node_modules/
+.claude/settings.local.json
+
+# Original artwork stays on this computer only; the web-sized copies live in docs/assets.
+/*.pdf
+/*.png
+/*.jpg
+/*.jpeg

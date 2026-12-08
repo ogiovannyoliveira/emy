@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emilly Oliveira | Illustration and design portfolio</title>
+  <meta name="description" content="Portfolio of Emilly Oliveira, illustrator and designer: social media posts, presentation design, portraits, tattoo art, vector posters and editorial work.">
+  <meta name="theme-color" content="#f3ebdd">
+  <meta property="og:title" content="Emilly Oliveira | Illustration and design portfolio">
+  <meta property="og:description" content="Illustration and design somewhere between art and science.">
+  <meta property="og:image" content="assets/img/portrait.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <!-- Painterly filters shared by the decorative shapes -->
+  <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="paint" x="-20%" y="-20%" width="140%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="7" result="warp"/>
+        <feDisplacementMap in="SourceGraphic" in2="warp" scale="16" xChannelSelector="R" yChannelSelector="G" result="shape"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="3" result="grain"/>
+        <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.9" result="speckle"/>
+        <feComposite in="shape" in2="speckle" operator="in"/>
+      </filter>
+      <filter id="brush" x="-10%" y="-30%" width="120%" height="160%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.02 0.25" numOctaves="3" seed="11" result="streaks"/>
+        <feDisplacementMap in="SourceGraphic" in2="streaks" scale="10" xChannelSelector="R" yChannelSelector="G" result="shape"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.015 0.6" numOctaves="2" seed="5" result="bristles"/>
+        <feColorMatrix in="bristles" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1" result="dry"/>
+        <feComposite in="shape" in2="dry" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="site-nav" data-nav>
+    <a class="site-nav__name" href="#top">Emilly</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#content">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Introduction -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__my">My</span>
+          <span class="hero__word">Portfolio</span>
+        </h1>
+
+        <div class="hero__art">
+          <svg class="hero__disc" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <circle cx="200" cy="200" r="168" fill="var(--ochre)" filter="url(#paint)"/>
+          </svg>
+          <svg class="hero__swash" viewBox="0 0 600 120" aria-hidden="true" focusable="false">
+            <path d="M18 78 C 140 30, 300 104, 582 44" fill="none" stroke="var(--sky)" stroke-width="34" stroke-linecap="round" filter="url(#brush)"/>
+          </svg>
+          <figure class="arch">
+            <img src="assets/img/portrait.webp" width="731" height="905"
+                 alt="Black-and-white drawing of Emilly smiling in a greenhouse full of plants">
+          </figure>
+          <img class="hero__sun hero__sun--1" src="assets/img/sun.webp" alt="" width="84" height="80">
+          <img class="hero__sun hero__sun--2" src="assets/img/sun.webp" alt="" width="84" height="80">
+          <img class="hero__sun hero__sun--3" src="assets/img/sun.webp" alt="" width="84" height="80">
+        </div>
+
+        <p class="hero__tagline">Emilly Oliveira, illustrator and designer somewhere between art and science</p>
+      </div>
+
+      <nav class="hero__index wrap" aria-label="Work categories">
+        <a href="#social-media">Social media</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#portraits">Portraits</a>
+        <a href="#tattoo">Tattoo art</a>
+        <a href="#illustration">Illustration</a>
+        <a href="#editorial">Editorial</a>
+      </nav>
+    </section>
+
+    <!-- 2. About me -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 class="section-title" id="about-title" data-reveal>
+          <img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">About me
+        </h2>
+
+        <div class="about__grid">
+          <div class="about__bio" data-reveal>
+            <div class="about__photo">
+              <svg class="about__blob" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+                <path d="M210 28 C 300 30, 372 96, 368 196 C 364 292, 296 372, 196 370 C 96 368, 30 300, 34 200 C 38 104, 120 26, 210 28 Z" fill="var(--sky)" filter="url(#paint)"/>
+              </svg>
+              <img src="assets/img/photo-bio.webp" width="663" height="710"
+                   alt="Emilly hugging her white cat, in a hand-painted golden frame">
+            </div>
+            <p class="about__hello">Hi, I'm Emilly! :)</p>
+            <p>Somewhere between art and science, I find my inspiration. I'm an illustrator and designer with a curiosity for the world and the people in it. My work explores visual storytelling, creativity, and the little details that make ideas meaningful.</p>
+            <p>Alongside my creative practice, I'm a Psychology student with a particular interest in human behavior and neuroscience. This perspective shapes the way I observe, interpret, and translate ideas into visual experiences.</p>
+          </div>
+
+          <div class="about__facts">
+            <div class="fact" data-reveal>
+              <h3>Education</h3>
+              <p>Bachelor of Arts in Psychology</p>
+            </div>
+            <div class="fact" data-reveal>
+              <h3>Languages</h3>
+              <ul>
+                <li>Portuguese <span>Native</span></li>
+                <li>English <span>B2–C1</span></li>
+              </ul>
+            </div>
+            <div class="fact fact--wide" data-reveal>
+              <h3>Experience</h3>
+              <ul class="timeline">
+                <li><strong>Digital Illustrator and Designer</strong> <span>Freelance, 2020 to present</span></li>
+                <li><strong>ABA Therapist Assistant</strong> <span>CEADI, July 2025</span></li>
+                <li><strong>Neuropsychological Assessment Assistant</strong> <span>July 2025</span></li>
+              </ul>
+            </div>
+            <div class="fact" data-reveal>
+              <h3>Hard skills</h3>
+              <ul class="chips">
+                <li>Canva</li>
+                <li>Procreate</li>
+                <li>Adobe Illustrator</li>
+                <li>Adobe Photoshop</li>
+              </ul>
+            </div>
+            <div class="fact" data-reveal>
+              <h3>Contact</h3>
+              <ul class="contact-list">
+                <li><a href="mailto:emilly.moreno.244@gmail.com">emilly.moreno.244@gmail.com</a></li>
+                <li><a href="https://www.linkedin.com/in/emilly-oliveira-b7048b431" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/emillyaqn" target="_blank" rel="noopener">Instagram @emillyaqn</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Content -->
+    <section class="band band--rust contents" id="content" aria-labelledby="content-title">
+      <div class="wrap contents__inner">
+        <div class="contents__sun" data-reveal>
+          <svg viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <circle cx="200" cy="200" r="170" fill="var(--ochre)" filter="url(#paint)"/>
+          </svg>
+          <h2 class="section-title" id="content-title">
+            <img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Content
+          </h2>
+        </div>
+        <ol class="contents__list">
+          <li class="contents__item contents__item--1"><a href="#social-media"><span>01</span>Posts for social media</a></li>
+          <li class="contents__item contents__item--2"><a href="#presentations"><span>02</span>Presentation design</a></li>
+          <li class="contents__item contents__item--3"><a href="#portraits"><span>03</span>Portrait illustrations</a></li>
+          <li class="contents__item contents__item--4"><a href="#tattoo"><span>04</span>Tattoo art</a></li>
+          <li class="contents__item contents__item--5"><a href="#illustration"><span>05</span>Vector, poster and flat illustration</a></li>
+          <li class="contents__item contents__item--6"><a href="#editorial"><span>06</span>Editorial</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3.1 Social media -->
+    <section class="band band--ochre work" id="social-media" aria-labelledby="social-title">
+      <div class="wrap">
+        <header class="work__head" data-reveal>
+          <span class="work__num">01</span>
+          <h3 class="work__title" id="social-title"><img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Posts for social media</h3>
+          <p class="work__intro">Carousels that turn psychology and philosophy into something you'd stop scrolling for: hand-lettered, illustrated and made to be read slide by slide.</p>
+        </header>
+
+        <article class="project project--side" data-reveal>
+          <div class="project__info">
+            <h4>Avoidant coping</h4>
+            <p>A college talk on avoidant coping and the use of psychoactive substances, drawn in a single loose line and written for @enrudite.</p>
+            <p class="project__meta">Instagram carousel, 6 slides</p>
+          </div>
+          <div class="carousel" data-carousel>
+            <div class="carousel__track" tabindex="0" role="region" aria-label="Avoidant coping slides">
+              <button class="slide" type="button" data-gallery="college-talk" data-full="assets/work/social/college-talk-01.webp"><img src="assets/work/social/college-talk-01.webp" width="1080" height="1350" loading="lazy" alt="Avoidant coping and the use of psychoactive substances: title slide with a drawn chair holding a wine glass and a bottle"></button>
+              <button class="slide" type="button" data-gallery="college-talk" data-full="assets/work/social/college-talk-02.webp"><img src="assets/work/social/college-talk-02.webp" width="1080" height="1350" loading="lazy" alt="Avoidant coping, slide 2 of 6"></button>
+              <button class="slide" type="button" data-gallery="college-talk" data-full="assets/work/social/college-talk-03.webp"><img src="assets/work/social/college-talk-03.webp" width="1080" height="1350" loading="lazy" alt="Avoidant coping, slide 3 of 6: there are a lot of new stimuli, from constant stresses to the need to belong"></button>
+              <button class="slide" type="button" data-gallery="college-talk" data-full="assets/work/social/college-talk-04.webp"><img src="assets/work/social/college-talk-04.webp" width="1080" height="1350" loading="lazy" alt="Avoidant coping, slide 4 of 6"></button>
+              <button class="slide" type="button" data-gallery="college-talk" data-full="assets/work/social/college-talk-05.webp"><img src="assets/work/social/college-talk-05.webp" width="1080" height="1350" loading="lazy" alt="Avoidant coping, slide 5 of 6"></button>
+              <button class="slide" type="button" data-gallery="college-talk" data-full="assets/work/social/college-talk-06.webp"><img src="assets/work/social/college-talk-06.webp" width="1080" height="1350" loading="lazy" alt="Avoidant coping, slide 6 of 6"></button>
+            </div>
+            <div class="controls">
+              <button class="icon-btn" type="button" data-step="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+              <span class="controls__count" aria-live="polite">1 / 6</span>
+              <button class="icon-btn" type="button" data-step="1" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--side" data-reveal>
+          <div class="project__info">
+            <h4>Schopenhauer</h4>
+            <p>One line from Schopenhauer on where happiness lives, handwritten on a notebook page and kept company by a pencil-drawn cat in a party hat.</p>
+            <p class="project__meta">Instagram post, 2 slides</p>
+          </div>
+          <div class="carousel" data-carousel>
+            <div class="carousel__track" tabindex="0" role="region" aria-label="Schopenhauer slides">
+              <button class="slide" type="button" data-gallery="schopenhauer" data-full="assets/work/social/schopenhauer-01.webp"><img src="assets/work/social/schopenhauer-01.webp" width="1080" height="1350" loading="lazy" alt="Schopenhauer once wrote that it's difficult to find happiness within oneself, but impossible to find it anywhere else: handwritten on a notebook page with a drawn cat in a party hat"></button>
+              <button class="slide" type="button" data-gallery="schopenhauer" data-full="assets/work/social/schopenhauer-02.webp"><img src="assets/work/social/schopenhauer-02.webp" width="1080" height="1350" loading="lazy" alt="Schopenhauer post, slide 2 of 2"></button>
+            </div>
+            <div class="controls">
+              <button class="icon-btn" type="button" data-step="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+              <span class="controls__count" aria-live="polite">1 / 2</span>
+              <button class="icon-btn" type="button" data-step="1" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3.2 Presentation design -->
+    <section class="band band--sky work" id="presentations" aria-labelledby="presentations-title">
+      <div class="wrap">
+        <header class="work__head" data-reveal>
+          <span class="work__num">02</span>
+          <h3 class="work__title" id="presentations-title"><img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Presentation design</h3>
+          <p class="work__intro">Academic talks designed like little books: each deck gets its own texture, typeface and mood so the ideas land before the speaker says a word.</p>
+        </header>
+
+        <article class="project project--deck" data-reveal>
+          <div class="project__info">
+            <h4>Mindfulness</h4>
+            <p>A talk on mindfulness and self-awareness for an education course (EDUC 1150) at KPU, set in hand-drawn type with starry night shapes drifting in from the corners.</p>
+            <p class="project__meta">Presentation, 7 slides</p>
+          </div>
+          <div class="deck" data-deck="assets/work/decks/mindfulness" data-count="7" data-label="Mindfulness">
+            <button class="deck__stage" type="button" aria-label="Open the current slide full screen">
+              <img src="assets/work/decks/mindfulness-01.webp" width="1600" height="900" alt="Mindfulness, slide 1 of 7">
+            </button>
+            <div class="controls">
+              <button class="icon-btn" type="button" data-step="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+              <span class="controls__count" aria-live="polite">1 / 7</span>
+              <button class="icon-btn" type="button" data-step="1" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+            </div>
+            <div class="deck__thumbs" aria-label="Mindfulness slides"></div>
+          </div>
+        </article>
+
+        <article class="project project--deck" data-reveal>
+          <div class="project__info">
+            <h4>Women in prison</h4>
+            <p>A Legal Psychology seminar on the incarceration of women, built from vintage engravings, torn paper and a deep red accent.</p>
+            <p class="project__meta">Presentation, 19 slides, 2025</p>
+          </div>
+          <div class="deck" data-deck="assets/work/decks/prison" data-count="19" data-label="Women in prison">
+            <button class="deck__stage" type="button" aria-label="Open the current slide full screen">
+              <img src="assets/work/decks/prison-01.webp" width="1600" height="900" alt="Women in prison, slide 1 of 19">
+            </button>
+            <div class="controls">
+              <button class="icon-btn" type="button" data-step="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+              <span class="controls__count" aria-live="polite">1 / 19</span>
+              <button class="icon-btn" type="button" data-step="1" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+            </div>
+            <div class="deck__thumbs" aria-label="Women in prison slides"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3.3 Portrait illustrations -->
+    <section class="band band--ink work" id="portraits" aria-labelledby="portraits-title">
+      <div class="wrap">
+        <header class="work__head" data-reveal>
+          <span class="work__num">03</span>
+          <h3 class="work__title" id="portraits-title"><img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Portrait illustrations</h3>
+          <p class="work__intro">Faces drawn from light rather than line: each portrait comes out of a black ground through grain, stippling and a few confident strokes.</p>
+        </header>
+
+        <div class="prints">
+          <figure class="print" data-reveal>
+            <button type="button" data-gallery="portraits" data-full="assets/work/portraits/portrait-01.webp">
+              <img src="assets/work/portraits/portrait-01.webp" width="1400" height="1400" loading="lazy" alt="Lucia: black-and-white digital portrait of a woman with sunglasses on her head, glancing sideways">
+            </button>
+            <figcaption>Lucia</figcaption>
+          </figure>
+          <figure class="print" data-reveal>
+            <button type="button" data-gallery="portraits" data-full="assets/work/portraits/portrait-02.webp">
+              <img src="assets/work/portraits/portrait-02.webp" width="1400" height="1400" loading="lazy" alt="Jason: black-and-white digital portrait of a man with a mustache and a backwards cap">
+            </button>
+            <figcaption>Jason</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.4 Tattoo art -->
+    <section class="band band--paper work" id="tattoo" aria-labelledby="tattoo-title">
+      <div class="wrap">
+        <header class="work__head" data-reveal>
+          <span class="work__num">04</span>
+          <h3 class="work__title" id="tattoo-title"><img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Tattoo art</h3>
+          <p class="work__intro">Custom designs made to live on skin, from anime commissions to dotwork pieces with a dark sense of humor.</p>
+        </header>
+
+        <div class="flash" data-reveal>
+          <figure class="flash__item" style="--ratio: 1.4">
+            <button type="button" data-gallery="tattoo" data-full="assets/work/tattoo/encomenda-2020.webp">
+              <img src="assets/work/tattoo/encomenda-2020.webp" width="1600" height="1143" loading="lazy" alt="Line-art tattoo designs of two anime duos: All Might and Deku inside a diamond, and Gon and Killua in action">
+            </button>
+            <figcaption>Commission, 2020</figcaption>
+          </figure>
+          <figure class="flash__item" style="--ratio: 1">
+            <button type="button" data-gallery="tattoo" data-full="assets/work/tattoo/cult.webp">
+              <img src="assets/work/tattoo/cult.webp" width="1080" height="1080" loading="lazy" alt="Stippled tattoo design of a small horned lamb wearing a cape, with a floating crown with an eye">
+            </button>
+            <figcaption>Cult</figcaption>
+          </figure>
+          <figure class="flash__item" style="--ratio: 0.666">
+            <button type="button" data-gallery="tattoo" data-full="assets/work/tattoo/skeleton.webp">
+              <img src="assets/work/tattoo/skeleton.webp" width="1100" height="1652" loading="lazy" alt="Tattoo design of a seated skeleton holding up a lantern beside an open book">
+            </button>
+            <figcaption>Lantern</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.5 Vector, poster and flat illustration -->
+    <section class="band band--forest work" id="illustration" aria-labelledby="illustration-title">
+      <div class="wrap">
+        <header class="work__head" data-reveal>
+          <span class="work__num">05</span>
+          <h3 class="work__title" id="illustration-title"><img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Vector, poster and flat illustration</h3>
+          <p class="work__intro">Bold shapes, flat color and a little grain: posters and illustrations that read from across the room.</p>
+        </header>
+
+        <div class="posters">
+          <figure class="poster" data-reveal>
+            <button type="button" data-gallery="vector" data-full="assets/work/vector/havaianas.webp">
+              <img src="assets/work/vector/havaianas.webp" width="1500" height="1527" loading="lazy" alt="Havaianas poster with a macaw, monstera leaves and a flip-flop on a yellow background">
+            </button>
+            <figcaption><strong>Havaianas</strong> Poster concept</figcaption>
+          </figure>
+          <figure class="poster" data-reveal>
+            <button type="button" data-gallery="vector" data-full="assets/work/vector/heroes.webp">
+              <img src="assets/work/vector/heroes.webp" width="1280" height="1280" loading="lazy" alt="Three framed flat posters: Iron Man's helmet, Captain America with his shield, and The Flash's lightning emblem">
+            </button>
+            <figcaption><strong>Heroes</strong> Flat poster series</figcaption>
+          </figure>
+          <figure class="poster" data-reveal>
+            <button type="button" data-gallery="vector" data-full="assets/work/vector/airplane.webp">
+              <img src="assets/work/vector/airplane.webp" width="818" height="864" loading="lazy" alt="Flat illustration of a white airplane seen from above over an orange hexagon on dark teal">
+            </button>
+            <figcaption><strong>Airplane</strong> Vector illustration</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.6 Editorial -->
+    <section class="band band--paper work" id="editorial" aria-labelledby="editorial-title">
+      <div class="wrap">
+        <header class="work__head" data-reveal>
+          <span class="work__num">06</span>
+          <h3 class="work__title" id="editorial-title"><img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Editorial</h3>
+          <p class="work__intro">Print pieces where layout does the teaching: hierarchy, rhythm and illustration working together on the page.</p>
+        </header>
+
+        <article class="project project--editorial">
+          <div class="project__info" data-reveal>
+            <h4>Nonviolent communication</h4>
+            <p>A trifold booklet on welcoming that introduces Nonviolent Communication through Ruth Bebermeyer's poem and everyday situations with children and teenagers, each shown with a common reply and a nonviolent one.</p>
+            <p class="project__meta">Booklet, printed both sides</p>
+          </div>
+          <div class="sheets" data-reveal>
+            <button class="sheet sheet--front" type="button" data-gallery="cartilha" data-full="assets/work/editorial/cartilha-01.webp">
+              <img src="assets/work/editorial/cartilha-01.webp" width="2000" height="1414" loading="lazy" alt="Nonviolent communication booklet, first side: the title panel, a quote about NVC and the poem Words Are Windows">
+            </button>
+            <button class="sheet sheet--back" type="button" data-gallery="cartilha" data-full="assets/work/editorial/cartilha-02.webp">
+              <img src="assets/work/editorial/cartilha-02.webp" width="2000" height="1414" loading="lazy" alt="Nonviolent communication booklet, second side: three everyday situations, each with common replies and nonviolent ones">
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Thank you -->
+    <section class="thanks" id="contact" aria-labelledby="thanks-title">
+      <div class="wrap thanks__inner">
+        <div class="thanks__lamp" data-reveal>
+          <img src="assets/img/lamp.webp" width="1000" height="817" loading="lazy" alt="Watercolor illustration of a green desk lamp, switched on">
+        </div>
+        <div class="thanks__text" data-reveal>
+          <div class="thanks__glow" aria-hidden="true"></div>
+          <h2 class="section-title" id="thanks-title">
+            <img class="sun" src="assets/img/sun.webp" alt="" width="84" height="80">Thank you!
+          </h2>
+          <p>Thanks for spending a little time with my work. If something here sparked an idea, I'd love to hear about it.</p>
+          <a class="button" href="mailto:emilly.moreno.244@gmail.com">Write to me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__lead">Let's make something together.</p>
+      <ul class="footer__links">
+        <li><span>E-mail</span><a href="mailto:emilly.moreno.244@gmail.com">emilly.moreno.244@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/emilly-oliveira-b7048b431" target="_blank" rel="noopener">linkedin.com/in/emilly-oliveira-b7048b431</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/emillyaqn" target="_blank" rel="noopener">@emillyaqn</a></li>
+      </ul>
+      <div class="footer__base">
+        <p>&copy; <span data-year>2026</span> Emilly Oliveira</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" aria-label="Image viewer">
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <button class="icon-btn lightbox__close" type="button" aria-label="Close viewer" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg></button>
+    <button class="icon-btn lightbox__prev" type="button" aria-label="Previous image" data-step="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+    <button class="icon-btn lightbox__next" type="button" aria-label="Next image" data-step="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+    <p class="lightbox__count" aria-live="polite"></p>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

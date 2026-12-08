@@ -1,0 +1,14 @@
+{
+  "name": "emilly-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "Emilly's illustration & design portfolio. The site lives in docs/ (GitHub Pages-ready).",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "build:assets": "node tools/build-assets.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

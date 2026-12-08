@@ -1,0 +1,101 @@
+GENERAL STRUCTURE INFORMATION:
+Title font: Fraunces
+Secondary font: DM Sans
+Color palette to be used:
+#f3ebdd
+#8FA7C4
+#d9a441
+#a4572f
+#2f4a3a
+#1b1f27
+
+SITE STRUCTURE
+
+1. Introduction Section
+
+My photo (./Portrait)
+Title: My Portfolio
+
+2. About Me Section
+
+Before every section title, add (./Sun)
+
+Bio
+
+Photo of myself above the bio (./PhotoBIO)
+Hi, I'm Emilly! :)
+Somewhere between art and science, I find my inspiration. I'm an illustrator and designer with a curiosity for the world and the people in it. My work explores visual storytelling, creativity, and the little details that make ideas meaningful.
+
+Alongside my creative practice, I'm a Psychology student with a particular interest in human behavior and neuroscience. This perspective shapes the way I observe, interpret, and translate ideas into visual experiences.
+
+Education:
+Bachelor of Arts in Psychology
+
+Languages:
+Portuguese (Native)
+English (B2-C1)
+
+Experience:
+Digital Illustrator and Designer (Freelance) - 2020-Present
+ABA Therapist Assistant (CEADI) - July 2025
+Neuropsychological Assessment Assistant - Jul 2025
+
+Hard Skills:
+Canva
+Procreate
+Adobe Illustrator
+Adobe Photoshop
+
+Contact:
+emilly.moreno.244@gmail.com (e-mail)
+linkedin.com/in/emilly-oliveira-b7048b431 (LinkedIn)
+@emillyaqn (Instagram)
+
+3. Content:
+
+Posts for social media;
+
+(./College_talk)
+(./Schopenhauer)
+
+Presentation design;
+
+(./Mindfulness)
+(./Prison)
+
+Portrait Illustrations;
+
+(./IMG_0175)
+(./IMG_0179)
+
+Tattoo art;
+
+(./Encomenda_2020))
+(./Cult)
+(./IMG_0188)
+
+Vector, poster and flat illustration;
+
+(./1000118975)
+(./1000118976)
+(./Airplane)
+
+Editorial.
+
+(./Cartilha)
+
+4. Thank You Section.
+
+5. Footer
+emilly.moreno.244@gmail.com
+LinkedIn (linkedin.com/in/emilly-oliveira-b7048b431)
+Instagram (@emillyaqn)
+
+Reference portfolios:
+
+https://www.behance.net/gallery/244400739/PORTFOLIO-Graphic-Design-2026?tracking_source=search_projects|portfolio&l=7
+https://www.behance.net/gallery/256575403/Portfolio-2026?tracking_source=search_projects|portfolio&l=3
+
+Design style specifications:
+- retro/vintage style;
+- painterly-style elements e.g. (./Lamp)
